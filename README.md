@@ -1,9 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=200&section=header&text=Antony%20Aviles&fontColor=58a6ff&fontSize=42&fontAlignY=35&desc=%E2%9A%A1%20Data%20Science%20%7C%20Algorithmic%20Trading%20%7C%20Quantitative%20Analysis&descColor=8b949e&descSize=16&descAlignY=55&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=200&section=header&text=Antony%20Aviles&fontColor=58a6ff&fontSize=42&fontAlignY=35&desc=%E2%9A%A1%20Full-Stack%20Engineer%20%7C%20Algorithmic%20Trading%20%7C%20Startup%20Builder&descColor=8b949e&descSize=16&descAlignY=55&animation=fadeIn"/>
 
 <div align="center">
 
-> *"If you want to find the secrets of the universe, think in terms of energy, frequency, and vibration."*
-> — **Nikola Tesla**
+> *"Move fast. Build things that last. Let the code speak louder than the pitch."*
 
 <br>
 
@@ -19,17 +18,25 @@
 
 ```python
 class AntonyAviles:
-    role       = "Data Scientist & Quant Analyst"
-    focus      = ["Algorithmic Trading", "Quantitative Analysis", "Market Microstructure"]
-    languages  = ["Python", "R", "SQL"]
-    philosophy = "Los datos no mienten. Las emociones sí."
+    role       = "Full-Stack Engineer & Quant Builder"
+    focus      = ["Ride-Hailing Platforms", "Algorithmic Trading", "Real-Time Systems"]
+    languages  = ["TypeScript", "Python", "SQL", "React Native"]
+    philosophy = "No pitch decks. No meetings. Just ship."
     
-    current_project = {
-        "name": "Boot Trading",
-        "desc": "Autonomous crypto trading system with quantitative scoring (0-100)",
-        "stack": ["Python", "pandas", "ccxt", "PostgreSQL", "Streamlit"],
-        "status": "In Development 🔧"
-    }
+    building_now = [
+        {
+            "name": "Driver X",
+            "desc": "Full ride-hailing platform for Nicaragua — from zero to production",
+            "stack": ["React Native", "Node.js", "PostgreSQL + PostGIS", "Socket.IO"],
+            "status": "In Development 🔥"
+        },
+        {
+            "name": "Boot Trading",
+            "desc": "Autonomous crypto trading bot with quantitative scoring (0-100)",
+            "stack": ["Python", "pandas", "ccxt", "PostgreSQL"],
+            "status": "In Development 🔧"
+        }
+    ]
 ```
 
 ---
@@ -38,12 +45,32 @@ class AntonyAviles:
 
 <div align="center">
 
-**Languages & Core**
+**Languages**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+**Frontend & Mobile**
+
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+**Backend & Real-Time**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**Databases & Geo**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Data Science & ML**
 
@@ -51,15 +78,6 @@ class AntonyAviles:
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-
-**Visualization & BI**
-
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 **Trading & Finance**
 
@@ -67,15 +85,67 @@ class AntonyAviles:
 ![TA--Lib](https://img.shields.io/badge/TA--Lib-2C2C2C?style=flat-square&logo=tradingview&logoColor=white)
 ![Binance](https://img.shields.io/badge/Binance-F0B90B?style=flat-square&logo=binance&logoColor=black)
 
-**Infrastructure & DB**
+**Visualization & BI**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Infrastructure**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
 </div>
+
+---
+
+### 🔥 What I'm Building
+
+<div align="center">
+
+#### DRIVER X — Ride-Hailing Platform
+
+</div>
+
+> Building an entire ride-hailing ecosystem from scratch. No templates. No shortcuts. Raw engineering.
+
+| Component | Stack | Status |
+|-----------|-------|--------|
+| **Algorithm Engine** | 23 proprietary algorithms — dynamic pricing, driver scoring, anti-fraud, real-time negotiation | ✅ Complete |
+| **Database** | PostgreSQL + PostGIS — 24 tables, 60+ indexes, geospatial queries, 50+ config variables | ✅ Deployed |
+| **Backend API** | Node.js + TypeScript + Express + Prisma + Socket.IO — 30+ REST endpoints, WebSocket GPS tracking | ✅ Running |
+| **Admin Panel** | React — real-time dashboard, document review, config management, financial reports | ✅ Running |
+| **User App** | React Native + Expo — ride request, live map, negotiation, payment, ratings | 🔧 Building |
+| **Driver App** | React Native + Expo — trip management, wallet, GPS tracking, earnings dashboard | ⏳ Next |
+
+**Key numbers:** 6.5% commission model · bidirectional price negotiation · +35% surge cap · real-time GPS via WebSocket · dual confirmation payments · panic button protocol · mutual rating system
+
+---
+
+<div align="center">
+
+#### BOOT TRADING — Algorithmic Crypto Trading Bot
+
+[![Boot Trading](https://github-readme-stats.vercel.app/api/pin/?username=antonyaviles07&repo=boot-trading&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e)](https://github.com/antonyaviles07/boot-trading)
+
+</div>
+
+> Autonomous trading system that eliminates emotion from every decision.
+
+| Aspect | Detail |
+|--------|--------|
+| **Markets** | BTC, ETH, SOL, BNB, XRP, HYPE / USDT |
+| **Architecture** | 7-layer decision hierarchy — Context → Trend → Structure → Setup → Confirmation → Risk → Execution |
+| **Scoring** | 0-100 pts → A+, A, B, C, NO TRADE |
+| **Setups** | 6 defined strategies with binary conditions |
+| **Risk** | 0.5-1% per trade, 2% max daily, 10% max drawdown |
+| **Stack** | Python, pandas, ccxt, PostgreSQL, Streamlit |
 
 ---
 
@@ -92,25 +162,6 @@ class AntonyAviles:
 
 ---
 
-### 🏗️ Featured Project
-
-<div align="center">
-
-[![Boot Trading](https://github-readme-stats.vercel.app/api/pin/?username=antonyaviles07&repo=boot-trading&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e)](https://github.com/antonyaviles07/boot-trading)
-
-</div>
-
-| Aspecto | Detalle |
-|---------|---------|
-| **Qué es** | Bot autónomo de trading crypto con scoring cuantitativo |
-| **Mercados** | BTC, ETH, SOL, BNB, XRP, HYPE / USDT |
-| **Estrategias** | 5 setups con condiciones binarias |
-| **Scoring** | 0-100 pts → A+, A, B, C, NO TRADE |
-| **Riesgo** | 0.5-1% por trade, 2% max diario, 10% drawdown máx |
-| **Stack** | Python, pandas, ccxt, PostgreSQL, Streamlit |
-
----
-
 ### 📈 Activity
 
 <div align="center">
@@ -123,7 +174,7 @@ class AntonyAviles:
 
 <img src="https://komarev.com/ghpvc/?username=antonyaviles07&color=1f6feb&style=flat-square&label=Profile+Views" />
 
-*Building systems that think in data, not emotions.*
+**I don't build MVPs. I build the thing.**
 
 </div>
 
